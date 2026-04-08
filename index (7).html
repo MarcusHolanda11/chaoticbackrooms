@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Backrooms Wiki - Painel</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<!-- Defina o cargo aqui: role-member role-admin role-owner -->
+<body class="role-owner">
+  <div class="container">
+    <header class="header">
+      <div class="logo">BW</div>
+      <div class="title-block">
+        <h1>Backrooms Wiki — Painel</h1>
+        <p>Estrutura: Níveis • Entidades • Anomalias • Objetos</p>
+      </div>
+      <div class="role-indicator">Cargo: <strong class="role-label">Owner</strong></div>
+    </header>
+
+    <nav class="nav" aria-label="Clusters">
+      <a class="tab" href="clusters/niveis-cluster0.html">Níveis 0–199</a>
+      <a class="tab" href="clusters/niveis-cluster1.html">Níveis 200–399</a>
+      <a class="tab" href="clusters/niveis-cluster2.html">Níveis 400–599</a>
+      <a class="tab" href="clusters/niveis-cluster3.html">Níveis 600–799</a>
+      <a class="tab" href="clusters/niveis-cluster4.html">Níveis 800–999</a>
+
+      <a class="tab" href="clusters/entidades.html">Entidades</a>
+      <a class="tab" href="clusters/anomalias.html">Anomalias</a>
+      <a class="tab" href="clusters/objetos.html">Objetos</a>
+    </nav>
+
+    <div class="main">
+      <aside class="sidebar">
+        <div class="card">
+          <div class="section-title">Painel rápido</div>
+          <div><strong>Owner:</strong> Marcus</div>
+          <div><strong>Admins:</strong> editar manualmente no servidor</div>
+        </div>
+
+        <div class="card">
+          <div class="section-title">Clusters</div>
+          <div class="cluster-grid">
+            <div class="cluster"><strong>Níveis</strong><div class="size-sm muted">5 clusters</div></div>
+            <div class="cluster"><strong>Entidades</strong><div class="size-sm muted">1 cluster</div></div>
+            <div class="cluster"><strong>Anomalias</strong><div class="size-sm muted">1 cluster</div></div>
+            <div class="cluster"><strong>Objetos</strong><div class="size-sm muted">10 clusters</div></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="section-title">Atalhos</div>
+          <a class="tab" href="pages/template-page.html">Criar nova página (template)</a>
+        </div>
+      </aside>
+
+      <main class="content" role="main">
+        <div class="hero">
+          <img src="assets/images/placeholder.jpg" alt="Imagem principal" />
+          <div class="meta">
+            <h2 contenteditable="true" class="editable">Título do tópico — Ex: Nível 000</h2>
+            <p contenteditable="true" class="editable muted">Descrição curta do tópico. Use esta área para resumo e informações essenciais.</p>
+
+            <div class="controls">
+              <span class="btn">Salvar (manual)</span>
+              <span class="btn">Duplicar página</span>
+              <span class="btn btn-danger">Excluir</span>
+            </div>
+          </div>
+        </div>
+
+        <article>
+          <h3 class="size-lg">Conteúdo</h3>
+
+          <p contenteditable="true" class="editable size-md">
+            Texto livre. Para personalizar aplique classes: <span class="font-serif">font-serif</span>,
+            <span class="font-mono">font-mono</span>, <span class="size-xl accent">size-xl</span>,
+            <span class="color-red">color-red</span>.
+          </p>
+
+          <h4 class="size-md">Imagem principal</h4>
+          <figure>
+            <img src="assets/images/exemplo.jpg" alt="exemplo" class="figure-img" />
+            <figcaption contenteditable="true" class="editable size-sm muted">Legenda da imagem</figcaption>
+          </figure>
+
+          <h4 class="size-md">Áudio</h4>
+          <p class="size-sm muted">Som ambiente / efeito:</p>
+          <audio controls src="assets/audio/ambiente.mp3"></audio>
+
+          <h4 class="size-md">Links para outras wikis</h4>
+          <p><a href="pages/nivel-001.html">Nível 001 — Página exemplo</a></p>
+
+          <h4 class="size-md">Campos de metadados</h4>
+          <ul>
+            <li><strong>Cluster:</strong> Níveis / 0–199</li>
+            <li><strong>Risco:</strong> Alto</li>
+            <li><strong>Tags:</strong> labirinto; luzes; anomalia</li>
+          </ul>
+        </article>
+      </main>
+    </div>
+  </div>
+</body>
+</html>
